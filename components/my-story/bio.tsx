@@ -41,19 +41,32 @@ export function MyStoryBio() {
             (ACPHS) and Professor.
           </p>
           <p className="text-pretty">
-            I serve on the boards of{" "}
-            <a href="https://www.sphp.com" target="_blank" rel="noopener noreferrer" className={inlineLink}>
-              St. Peter&rsquo;s Health Partners of Trinity Health NY
-            </a>
-            ,{" "}
+            That commitment to service extends well beyond any campus. I am a member of the Women Presidents
+            Organization (WPO) and the Fifty Group. I serve on several boards and organizations, including{" "}
             <a href="https://www.wmht.org" target="_blank" rel="noopener noreferrer" className={inlineLink}>
               WMHT
+            </a>
+            ,{" "}
+            <a href="https://www.sphp.com" target="_blank" rel="noopener noreferrer" className={inlineLink}>
+              St. Peter&rsquo;s Health Partners
+            </a>
+            , the{" "}
+            <a href="https://www.fip.org" target="_blank" rel="noopener noreferrer" className={inlineLink}>
+              International Pharmaceutical Federation (FIP)
             </a>
             , and{" "}
             <a href="https://www.capitalizealbany.com" target="_blank" rel="noopener noreferrer" className={inlineLink}>
               Capitalize Albany Corporation
             </a>
-            .
+            , contributing my expertise in governance, healthcare, and education. I have also been involved with the
+            American Association of Colleges of Pharmacy Board (serving as chair of the Council of Deans), the Council
+            of Independent Colleges and Universities, 518 Elevated, the Center for Economic Growth, the Capital Region
+            and Rensselaer Chambers of Commerce, and the Association of Governing Boards of Universities and Colleges.
+          </p>
+          <p className="text-pretty">
+            As a member of Jubilee Christian Church, I volunteer through career coaching, leadership development, and
+            mentorship, supporting individuals through meaningful conversations and guidance. Coaching, mentoring,
+            leadership development, and listening to people remain among the ways I give my time most generously.
           </p>
           <p className="text-pretty">
             Globally, I serve as a board member and Vice President of the{" "}

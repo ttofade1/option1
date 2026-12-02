@@ -3,6 +3,7 @@ import { Footer } from "@/components/footer"
 import { pageMetadata } from "@/lib/seo"
 import { ImpactHero } from "@/components/impact/hero"
 import { ImpactSections } from "@/components/impact/sections"
+import { StatsSection } from "@/components/home/stats-section"
 import { PageReferences } from "@/components/page-references"
 import { IMPACT_KEYS } from "@/components/sources"
 
@@ -19,6 +20,7 @@ export default function ImpactPage() {
       <Navigation />
       <ImpactHero />
       <ImpactSections />
+      <StatsSection />
       <PageReferences keys={IMPACT_KEYS} />
       <Footer />
     </main>
